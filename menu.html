@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl" data-lang="ckb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.menu.title">مێنیو — میرا کافێ و چێشتخانە</title>
+  <meta name="description" content="مێنیوی نموونەیی میرا: قاوە، چا و خواردنەوەی سارد، بەیانیان و چێشتخانە، نان و شیرینی. براندەکە خەیاڵییە و نرخەکان تەنها بۆ نمایشن." data-i18n-content="meta.menu.desc">
+  <meta name="author" content="MIRA Café &amp; Kitchen concept">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f7f4ed">
+  <meta name="color-scheme" content="light">
+  <!-- Open Graph / social sharing. Relative og:image resolves against the deployed origin once one exists. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MIRA Café &amp; Kitchen">
+  <meta property="og:title" content="مێنیو — میرا کافێ و چێشتخانە" data-i18n-content="meta.menu.title">
+  <meta property="og:description" content="مێنیوی نموونەیی میرا: قاوە، چا و خواردنەوەی سارد، بەیانیان و چێشتخانە، نان و شیرینی. براندەکە خەیاڵییە و نرخەکان تەنها بۆ نمایشن." data-i18n-content="meta.menu.desc">
+  <meta property="og:image" content="assets/images/hero-room-lg.webp">
+  <meta property="og:image:alt" content="Warm café interior with wooden tables and soft light">
+  <meta property="og:locale" content="ckb_IQ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مێنیو — میرا کافێ و چێشتخانە" data-i18n-content="meta.menu.title">
+  <meta name="twitter:description" content="مێنیوی نموونەیی میرا: قاوە، چا و خواردنەوەی سارد، بەیانیان و چێشتخانە، نان و شیرینی. براندەکە خەیاڵییە و نرخەکان تەنها بۆ نمایشن." data-i18n-content="meta.menu.desc">
+  <meta name="twitter:image" content="assets/images/hero-room-lg.webp">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(window.location.search).get("lang");
+        var saved = window.localStorage.getItem("mira-lang");
+        var lang = (q === "en" || q === "ckb") ? q : ((saved === "en" || saved === "ckb") ? saved : "ckb");
+        if (q === "en" || q === "ckb") { window.localStorage.setItem("mira-lang", q); }
+        var root = document.documentElement;
+        root.setAttribute("lang", lang);
+        root.setAttribute("dir", lang === "ckb" ? "rtl" : "ltr");
+        root.setAttribute("data-lang", lang);
+      } catch (error) {
+        document.documentElement.setAttribute("lang", "ckb");
+        document.documentElement.setAttribute("dir", "rtl");
+      }
+    })();
+  </script>
+</head>
+<body class="page-menu">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">بازدانی ڕاستەوخۆ بۆ ناوەڕۆک</a>
+
+  <div class="demo-bar" role="note" aria-label="ئاگادارکردنەوە دەربارەی چەمکی نموونەیی" data-i18n-aria-label="demo.bar.aria">
+    <div class="container demo-bar__inner">
+      <span class="demo-bar__dot" aria-hidden="true"></span>
+      <span data-i18n="demo.bar.text">ئەمە چەمکێکی دیزاینە بۆ «میرا کافێ و چێشتخانە» — براندێکی خەیاڵی. ناوەڕۆک و نرخەکان تەنها بۆ نمایشن.</span>
+      <a class="demo-bar__link" href="about.html#concept" data-i18n="demo.bar.link">زیاتر بزانە</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="میرا کافێ و چێشتخانە — سەرەتا" data-i18n-aria-label="brand.aria">
+        <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M6.5 33V19.5C6.5 12.3 12.3 6.5 19.5 6.5h1C27.7 6.5 33.5 12.3 33.5 19.5V33" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M13 33V21.5a7 7 0 0 1 14 0V33" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><circle cx="20" cy="18.5" r="2.2" fill="currentColor"/><path d="M11 33h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="brand__label">
+          <span class="brand__name" data-i18n="brand.name">میرا</span>
+          <span class="brand__sub" data-i18n="brand.sub">کافێ و چێشتخانە</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="ناوینگەی سەرەکی" data-i18n-aria-label="nav.aria">
+        <a class="site-nav__link" href="index.html" data-i18n="nav.home">سەرەتا</a>
+        <a class="site-nav__link is-active" href="menu.html" aria-current="page" data-i18n="nav.menu">مێنیو</a>
+        <a class="site-nav__link" href="about.html" data-i18n="nav.about">دەربارە</a>
+        <a class="site-nav__link" href="gallery.html" data-i18n="nav.gallery">گەلەری</a>
+        <a class="site-nav__link" href="contact.html" data-i18n="nav.contact">پەیوەندی</a>
+      </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="گۆڕینی زمان بۆ ئینگلیزی">
+          <svg class="lang-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.5 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.5-4-9s1.4-6.5 4-9Z"/></svg>
+          <span class="lang-toggle__label" data-lang-label>English</span>
+        </button>
+        <button class="menu-toggle" type="button" data-drawer-open aria-controls="mobile-drawer" aria-expanded="false" aria-haspopup="dialog" aria-label="کردنەوەی مێنیوی گەشتکردن" data-i18n-aria-label="header.openMenu">
+          <span class="menu-toggle__label" data-i18n="header.menuLabel">مێنیو</span>
+          <svg class="menu-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <dialog class="mobile-drawer" id="mobile-drawer" aria-labelledby="drawer-title">
+    <div class="mobile-drawer__inner">
+      <div class="mobile-drawer__head">
+        <span class="mobile-drawer__title" id="drawer-title" data-i18n="drawer.title">گەشتکردن</span>
+        <button class="icon-button" type="button" data-drawer-close aria-label="داخستنی مێنیو" data-i18n-aria-label="drawer.close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="ناوینگەی سەرەکی" data-i18n-aria-label="nav.aria">
+        <a class="mobile-drawer__link" href="index.html"><span data-i18n="nav.home">سەرەتا</span><span class="mobile-drawer__link-num" aria-hidden="true">01</span></a>
+        <a class="mobile-drawer__link is-active" href="menu.html" aria-current="page"><span data-i18n="nav.menu">مێنیو</span><span class="mobile-drawer__link-num" aria-hidden="true">02</span></a>
+        <a class="mobile-drawer__link" href="about.html"><span data-i18n="nav.about">دەربارە</span><span class="mobile-drawer__link-num" aria-hidden="true">03</span></a>
+        <a class="mobile-drawer__link" href="gallery.html"><span data-i18n="nav.gallery">گەلەری</span><span class="mobile-drawer__link-num" aria-hidden="true">04</span></a>
+        <a class="mobile-drawer__link" href="contact.html"><span data-i18n="nav.contact">پەیوەندی</span><span class="mobile-drawer__link-num" aria-hidden="true">05</span></a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="گۆڕینی زمان بۆ ئینگلیزی">
+          <svg class="lang-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.5 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.5-4-9s1.4-6.5 4-9Z"/></svg>
+          <span class="lang-toggle__label" data-lang-label>English</span>
+        </button>
+        <p class="mobile-drawer__note" data-i18n="drawer.note">چەمکێکی کافێ و چێشتخانەی خەیاڵی. هەموو ناوەڕۆک و نرخەکان نموونەن.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="menu-title">
+      <div class="container menu-hero__layout">
+        <div class="page-hero__copy">
+          <p class="eyebrow" data-i18n="menu.eyebrow">مێنیو</p>
+          <h1 class="page-hero__title" id="menu-title"><span data-i18n="menu.title.a">مێنیویەکی کورت،</span> <em data-i18n="menu.title.em">بە خۆشەویستی ئامادەکراو</em><span data-i18n="menu.title.b">.</span></h1>
+          <p class="page-hero__lead" data-i18n="menu.lead">لە قاوەیەکی هێمنەوە تا قاپێکی بەیانیانی درەنگ و شیرینییەکی سادە — هەموو شتێک بە سادەیی هەڵبژێردراوە. ئەم مێنیویە نموونەییە و بۆ چەمکێکی خەیاڵی دروست کراوە.</p>
+        </div>
+        <aside class="menu-notes" aria-labelledby="menu-notes-title">
+          <h2 class="menu-notes__title" id="menu-notes-title" data-i18n="menu.notes.title">دەربارەی ئەم مێنیویە</h2>
+          <ul class="menu-notes__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="menu.notes.1">نرخەکان بە دیناری عێراقی (IQD) ن و تەنها بۆ نمایشن.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="menu.notes.2">هەموو خواردن و نرخەکان ناوەڕۆکی نموونەن بۆ براندێکی خەیاڵی.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="menu.notes.3">هیچ پارەدانی ئۆنلاین یان داواکردنی زیندوو بەستراوە نییە.</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu-list" aria-labelledby="menu-list-title">
+      <div class="container">
+        <h2 class="sr-only" id="menu-list-title" data-i18n="nav.menu">مێنیو</h2>
+        <div class="menu-toolbar">
+          <div class="filter-tabs" role="group" aria-label="فلتەرکردنی مێنیو بە پۆل" data-i18n-aria-label="menu.filters.aria">
+            <button type="button" class="filter-tab" data-filter="all" aria-pressed="true" data-i18n="menu.filter.all">هەموو</button>
+            <button type="button" class="filter-tab" data-filter="coffee" aria-pressed="false" data-i18n="menu.filter.coffee">قاوە</button>
+            <button type="button" class="filter-tab" data-filter="cold" aria-pressed="false" data-i18n="menu.filter.cold">چا و سارد</button>
+            <button type="button" class="filter-tab" data-filter="kitchen" aria-pressed="false" data-i18n="menu.filter.kitchen">چێشتخانە و بەیانیان</button>
+            <button type="button" class="filter-tab" data-filter="bakery" aria-pressed="false" data-i18n="menu.filter.bakery">نان و شیرینی</button>
+          </div>
+          <p class="menu-result" data-menu-count aria-live="polite" aria-atomic="true">16 لە 16 بەند نیشان دەدرێت</p>
+        </div>
+        <noscript><p class="demo-note noscript-note">ئەم بەشە بۆ کارکردن پێویستی بە JavaScript هەیە. / This section needs JavaScript to display.</p></noscript>
+        <ul class="menu-grid" data-menu-grid></ul>
+        <div class="empty-state" data-menu-empty hidden>
+          <h2 class="empty-state__title" data-i18n="menu.empty.title">هیچ بەندێک نەدۆزرایەوە</h2>
+          <p class="empty-state__text" data-i18n="menu.empty.text">لەم پۆلەدا هێشتا هیچ نییە. هەوڵی پۆلێکی تر بدە یان هەموو مێنیوەکە ببینە.</p>
+          <button type="button" class="btn btn--primary" data-empty-reset data-i18n="menu.empty.reset">هەموو بەندەکان نیشان بدە</button>
+        </div>
+        <div class="demo-note menu-demo-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><p data-i18n="menu.legend">هەموو بەندەکان نموونەن و نرخەکان تەنها بۆ نمایشن.</p></div>
+
+        <div class="menu-order" id="order">
+          <div class="order-card">
+            <div>
+              <p class="eyebrow" data-i18n="menu.order.eyebrow">داواکردن</p>
+              <h2 class="order-card__title"><span data-i18n="menu.order.title.a">هێڵی داواکردنی واتساپ،</span> <em data-i18n="menu.order.title.em">ئامادە بۆ بەستن</em><span data-i18n="menu.order.title.b">.</span></h2>
+              <p class="order-card__text" data-i18n="menu.order.text">دیمۆکە پێکهاتەیەکی واتساپی لەخۆدەگرێت کە بە فایلی ڕێکخستنەوە بەستراوەتەوە. کاتێک ژمارەیەکی ڕاستەقینە زیاد بکرێت، دوگمەکە لینکێکی واتساپی پڕکراو دروست دەکات؛ تا ئەو کاتە بە ڕاستگۆیی «بەستراو نییە» دەردەکەوێت.</p>
+            </div>
+            <div class="order-card__actions">
+              <p class="order-card__status" data-wa-status data-state="unconfigured" data-i18n="menu.order.status.unconfigured">لەم دیمۆیەدا واتساپ بەستراوە نییە</p>
+              <button type="button" class="btn btn--primary" data-whatsapp-order aria-controls="order-channel-note" aria-expanded="false"><span data-i18n="menu.order.button">دەستپێکردنی داواکاری بە واتساپ</span><svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+              <div class="demo-note order-channel-note" id="order-channel-note" tabindex="-1" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg>
+                <p><strong data-i18n="menu.order.noteTitle">هیچ ژمارەی واتساپێک بەستراوە نییە</strong><br><span data-i18n="menu.order.noteText">بۆ چالاککردنی ئەم دوگمەیە، contact.whatsapp لە فایلی js/config.js پڕبکەرەوە بە ژمارەیەکی نێودەوڵەتی بێ +. ئەم دیمۆیە بە مەبەست هیچ ژمارەیەک لەخۆنەگرتووە.</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-brand__name" href="index.html" aria-label="میرا کافێ و چێشتخانە — سەرەتا" data-i18n-aria-label="brand.aria"><span data-i18n="brand.name">میرا</span></a>
+          <p class="footer-brand__sub" data-i18n="brand.sub">کافێ و چێشتخانە</p>
+          <p class="footer-brand__text" data-i18n="footer.brandText">چەمکێکی کافێ و چێشتخانەی خەیاڵی — دیزاین کراوە بۆ پیشاندانی چۆنیەتی دەرکەوتنی براندێکی گەرم و دووزمانە لەسەر وێب.</p>
+        </div>
+        <nav aria-label="گەڕان" data-i18n-aria-label="footer.explore">
+          <h2 class="footer-heading" data-i18n="footer.explore">گەڕان</h2>
+          <div class="footer-links">
+          <a href="index.html" data-i18n="nav.home">سەرەتا</a>
+          <a href="menu.html" data-i18n="nav.menu">مێنیو</a>
+          <a href="about.html" data-i18n="nav.about">دەربارە</a>
+          <a href="gallery.html" data-i18n="nav.gallery">گەلەری</a>
+          <a href="contact.html" data-i18n="nav.contact">پەیوەندی</a>
+          </div>
+        </nav>
+        <nav aria-label="لە مێنیوەکە" data-i18n-aria-label="footer.menuTitle">
+          <h2 class="footer-heading" data-i18n="footer.menuTitle">لە مێنیوەکە</h2>
+          <div class="footer-links">
+            <a href="menu.html" data-i18n="footer.fullMenu">هەموو مێنیوەکە</a>
+            <a href="menu.html?category=coffee" data-i18n="footer.coffee">قاوە</a>
+            <a href="menu.html?category=cold" data-i18n="footer.cold">چا و خواردنەوەی سارد</a>
+            <a href="menu.html?category=kitchen" data-i18n="footer.kitchen">چێشتخانە و بەیانیان</a>
+            <a href="menu.html?category=bakery" data-i18n="footer.bakery">نان و شیرینی</a>
+          </div>
+        </nav>
+        <nav aria-label="چەمک" data-i18n-aria-label="footer.conceptTitle">
+          <h2 class="footer-heading" data-i18n="footer.conceptTitle">چەمک</h2>
+          <div class="footer-links">
+            <a href="about.html#story" data-i18n="footer.story">چیرۆکی چەمک</a>
+            <a href="contact.html#channels" data-i18n="footer.channels">واتساپ و تەلەفۆن</a>
+            <a href="contact.html#location" data-i18n="footer.location">شوێن و نەخشە</a>
+            <a href="contact.html#message" data-i18n="footer.message">ناردنی پەیام</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-disclosure">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg>
+        <p data-i18n="footer.disclosure">«میرا کافێ و چێشتخانە» براندێکی خەیاڵی و نموونەییە. هیچ بازرگانی، ناونیشان، ژمارە تەلەفۆن، کاتژمێری کارکردن یان پێداچوونەوەی ڕاستەقینە لەم وێبسایتەدا نییە.</p>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-bottom__brand" data-i18n="footer.copyright">© {year} میرا کافێ و چێشتخانە. چەمکی خەیاڵی.</p>
+        <p data-i18n="footer.built">دیمۆی ستاتیک · بێ شوێنکەوتن · بێ سێرڤەر</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
